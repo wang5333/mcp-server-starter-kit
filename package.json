@@ -1,0 +1,40 @@
+{
+  "name": "mcp-server-starter-kit",
+  "version": "0.1.0",
+  "description": "Scaffold a dependency-free local MCP server for repository context and safe file reads.",
+  "type": "module",
+  "bin": {
+    "mcp-server-starter-kit": "./bin/mcp-server-starter-kit.js"
+  },
+  "scripts": {
+    "check": "node --check bin/mcp-server-starter-kit.js && node --check src/cli.mjs && node --test tests/*.test.mjs",
+    "test": "npm run check"
+  },
+  "keywords": [
+    "ai-agent",
+    "codex",
+    "cursor",
+    "claude",
+    "mcp"
+  ],
+  "author": "wang5333",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wang5333/mcp-server-starter-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wang5333/mcp-server-starter-kit/issues"
+  },
+  "homepage": "https://github.com/wang5333/mcp-server-starter-kit#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE"
+  ]
+}
